@@ -1,0 +1,6 @@
+{
+  "name": "Psychologist Booking Portal",
+  "description": "A proof of concept demonstrating authentication-guarded scheduling, protected routing, and state-preserving redirects for a mental health platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
